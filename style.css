@@ -1,0 +1,12 @@
+.container{
+    text-align: center;
+}
+
+.tab{
+margin-left: 700px;
+color: red;
+}
+
+.tab:hover{
+    color: white;
+}
